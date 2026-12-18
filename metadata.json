@@ -1,0 +1,6 @@
+{
+  "name": "Tonia Luxe Prestige",
+  "description": "Luxury fragrance house offering authentic Extrait de Parfum, Oud reserves, and curated discovery coffrets with secure online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
